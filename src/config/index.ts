@@ -4,7 +4,7 @@ export const SITE_CONFIG: SiteConfig = {
   title: "Neil Justin Mallari — Software Engineer",
   author: "Neil Justin Mallari",
   description:
-    "Software Engineer based in Cavite, Philippines, specializing in full-stack development with Next.js, NestJS, and TypeScript.",
+    "Software Engineer based in Cavite, Philippines, building full-stack products with TypeScript, Python, PostgreSQL, and MongoDB.",
   lang: "en",
   siteLogo: "/neil-profile.jpg",
   navLinks: [
@@ -25,37 +25,52 @@ export const SITE_CONTENT: SiteContent = {
     name: "Neil Justin Mallari",
     specialty: "Software Engineer",
     summary:
-      "Software Engineer based in Cavite, Philippines, specializing in full-stack development with Next.js, NestJS, and TypeScript.",
+      "Software Engineer based in Cavite, Philippines, specializing in full-stack development with Next.js, NestJS, TypeScript, Python, PostgreSQL, and MongoDB.",
     email: "neiljustin.mallari@proton.me",
   },
   experience: [
     {
-      company: "Thorne Consulting (US, Remote) — Contract",
-      position: "Lead Software Engineer (Interim)",
-      startDate: "Mar 2026",
-      endDate: "Sept 2026",
+      company: "Freelance (Remote) — Consulting",
+      position: "Consultant",
+      startDate: "2026",
+      endDate: "Present",
       summary: [
-        "Second engineer on the founding team of a career-readiness startup; grew into the interim lead role.",
-        "Planned features end-to-end — specifying database schemas, API contracts, and frontend component breakdowns that mentored engineers built against — then reviewed the code they shipped.",
-        "Managed deployments and releases, and acted as the bridge between engineering and non-technical staff for day-to-day support.",
-        "Conducted ~55 technical interviews covering system design and culture fit, directly mentored 2 interns, and onboarded new engineers on the codebase's architecture and engineering process."
+        "Reviewed in-progress client projects, then reported back on architecture, code quality, UX, and delivery risk.",
+        "Built and shipped a career readiness assessment platform for a client, from database schema to Render deployment.",
       ],
     },
     {
-      company: "Career Team LLC (US, Remote)",
+      company: "Thorne Consulting (US, Remote) — Contract",
+      position: "Founding Software Engineer",
+      startDate: "Mar 2026",
+      endDate: "Sept 2026",
+      summary: [
+        "Second engineer on the founding team of a career-readiness startup, growing into an interim lead role.",
+        "Planned features end-to-end — specifying database schemas, API contracts, and frontend component breakdowns that mentored engineers built against — then reviewed the code they shipped.",
+        "Wrote and shipped code, ran deployments and releases, and handled day-to-day support between engineering and non-technical staff.",
+        "Conducted ~55 technical interviews covering system design and culture fit, directly mentored 2 interns, and onboarded new engineers onto the codebase's architecture and engineering process."
+      ],
+    },
+    {
+      company: "Career Team Enterprises (US, Remote)",
       position: "Software Engineer",
       startDate: "May 2025",
       endDate: "Jun 2026",
       summary: [
-        "Built features on a multi-tenant workforce platform serving thousands of users across government agencies and school organizations, using NestJS, Next.js, and MongoDB.",
-        "Built the multi-tenant admin dashboard and improved its load performance by fixing slow MongoDB queries.",
-        "Shipped admin profile management and configurable workforce forms used by client organizations.",
-        "Facilitated daily standups for a 15-person cross-functional team, acting as the bridge between developers and product to keep sprint goals on track.",
-        "Conducted technical interviews for engineering candidates and buddied 2 new engineers through onboarding and codebase walkthroughs."
+        "Built features on a multi-tenant workforce platform used by thousands of users across 9 government and school organizations.",
+        "Shipped the admin dashboard, profile management, and configurable workforce forms for client organizations.",
+        "Sped up the dashboard by fixing slow MongoDB queries.",
+        "Ran daily standups for a 15-person cross-functional team, bridged developers and product to keep sprint goals on track, interviewed ~40 engineering candidates, and onboarded 2 new engineers as their onboarding buddy."
       ],
     },
   ],
   projects: [
+    {
+      name: "Clinic Booking Platform",
+      summary:
+        "Multi-clinic booking system: slots, bookings and a waitlist, served to an Angular client over a versioned REST API. Built with a .NET API, PostgreSQL, Redis, OpenTelemetry and SLO-gated deploys on Render.",
+      linkPreview: "/",
+    },
     {
       name: "MarkNote",
       summary: "Full-stack markdown note-taking app built with the MERN stack, containerized with Docker and deployed on Render.",
@@ -63,23 +78,17 @@ export const SITE_CONTENT: SiteContent = {
       linkSource: "https://github.com/neil-justin/marknote",
       image: "/marknote.jpeg",
     },
-    {
-      name: "Tasky",
-      summary: "A to-do list app built in vanilla JavaScript and CSS — no frameworks, just fundamentals.",
-      linkPreview: "/",
-      linkSource: "https://github.com/neil-justin/todo-list-app",
-      image: "/tasky.jpeg",
-    },
   ],
   about: {
     description: `
-      Hello, I'm Neil Justin Mallari, a Software Engineer based in Cavite, Philippines.
-      I specialize in full-stack development with Next.js, NestJS, MongoDB, and TypeScript.
+      Full-stack developer based in Cavite, open to relocation. I work mainly in TypeScript and Python:
+      React and Next.js on the front end, Node, NestJS, FastAPI, and PostgreSQL or MongoDB on the back.
 
-      Most recently, I served as interim Lead Software Engineer at Thorne Consulting, a US-based career-readiness startup,
-      after building multi-tenant workforce platforms at Career Team used by thousands across government agencies and schools.
+      At Career Team I built features on a multi-tenant workforce platform serving nine government and school
+      organizations, including the admin dashboard, which I later sped up by fixing slow MongoDB queries.
 
-      Outside of work, I'm deepening my knowledge of distributed systems and system design.
+      Alongside that I joined Thorne Consulting as an early engineer, where I planned features, reviewed code,
+      ran releases, interviewed candidates, and mentored interns before handing the lead role to a replacement.
     `,
     image: "/neil-profile.jpg",
   },
